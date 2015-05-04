@@ -6,3 +6,5 @@ We really hope you like this app and find it useful. This wiki will be almost un
 
 Resource Quick-links:
 ---------------------
+
+[[JSON Manifests]]
