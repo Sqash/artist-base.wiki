@@ -20,3 +20,4 @@ It is recommended that all JSON files in the `app/assets/json/` directory be nam
 - [[home.json]]
 - [[about.json]]
 - [[nav.json]]
+- [[gallery.json]]
