@@ -17,6 +17,6 @@ It is recommended that all JSON files in the `app/assets/json/` directory be nam
 
 ## Links to individual file details
 
-[[home.json]]
-[[about.json]]
-[[nav.json]]
+- [[home.json]]
+- [[about.json]]
+- [[nav.json]]
