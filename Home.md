@@ -8,3 +8,5 @@ Resource Quick-links:
 ---------------------
 
 [[JSON Manifests]]
+
+[[Making a new gallery]]
